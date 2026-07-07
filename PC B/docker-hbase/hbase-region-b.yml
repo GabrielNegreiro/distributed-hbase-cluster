@@ -1,0 +1,26 @@
+version: "3"
+
+services:
+  hbase-region-b:
+    image: bde2020/hbase-regionserver:1.0.0-hbase1.2.6
+    container_name: hbase-region-b
+    hostname: hbase-region-b
+    environment:
+      HBASE_CONF_hbase_rootdir: hdfs://IPredePrivadaPcA:9000/hbase
+      HBASE_CONF_hbase_cluster_distributed: "true"
+      HBASE_CONF_hbase_zookeeper_quorum: IPredePrivadaPcA
+      HBASE_CONF_hbase_master: IPredePrivadaPcA:16000
+      HBASE_CONF_hbase_master_hostname: IPredePrivadaPcA
+      HBASE_CONF_hbase_master_port: 16000
+      HBASE_CONF_hbase_regionserver_port: 16020 
+      HBASE_CONF_hbase_regionserver_hostname: hbase-region-b
+      HBASE_CONF_hbase_regionserver_info_port: 16030
+      HBASE_MANAGES_ZK: "false"
+    ports:
+      - "16030:16030"
+      - "16020:16020"
+    extra_hosts:
+     - "hbase-master:IP_DO_PC_A"
+     - "namenode:IP_DO_PC_A"
+     - "hbase-region:IP_DO_PC_A"
+     - "datanode:IP_DO_PC_A"

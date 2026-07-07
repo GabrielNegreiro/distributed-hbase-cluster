@@ -1,0 +1,28 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Datasets grandes
+*.csv
+*.zip
+*.rar
+*.7z
+
+# Docker / logs
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Arquivos acidentais
+20
+100}
+ValueFilter*
+[dados*
