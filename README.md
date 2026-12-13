@@ -232,7 +232,47 @@ Ao final do projeto foi possível:
 
 ---
 
-# Considerações Finais
+## Créditos e projeto de referência
+
+Este projeto foi desenvolvido para fins acadêmicos, utilizando
+como base o repositório:
+
+- [Big Data Europe — docker-hbase](https://github.com/big-data-europe/docker-hbase)
+
+Os créditos pela implementação original pertencem à organização
+Big Data Europe e aos respectivos desenvolvedores e mantenedores
+do projeto.
+
+## Adaptações e contribuições
+
+As contribuições realizadas neste projeto concentram-se em:
+
+- Adaptação da infraestrutura para execução distribuída entre
+  dois computadores físicos conectados à mesma rede local.
+- Personalização dos arquivos Docker Compose.
+- Configuração da comunicação entre os nós do cluster.
+- Configuração e integração de DataNodes e RegionServers.
+- Distribuição do armazenamento através do Hadoop HDFS.
+- Importação de grandes volumes de dados utilizando MapReduce
+  e ImportTsv.
+- Modelagem e consultas distribuídas utilizando Apache HBase.
+- Diagnóstico e resolução de problemas de infraestrutura,
+  conectividade e comunicação entre serviços.
+- Documentação da arquitetura e dos experimentos realizados.
+
+## Segurança e finalidade acadêmica
+
+Este repositório possui finalidade exclusivamente educacional
+e experimental, com foco no estudo de sistemas distribuídos,
+engenharia de infraestrutura, bancos de dados NoSQL e Big Data.
+
+As configurações foram utilizadas em um ambiente controlado
+de rede local e não são recomendadas para produção sem as
+devidas adaptações de segurança.
+
+Os endereços IP reais foram substituídos por identificadores
+genéricos, e os conjuntos de dados utilizados nos experimentos
+não estão incluídos neste repositório.
 
 Este projeto permitiu compreender, de forma prática, o funcionamento interno de um ambiente distribuído baseado em Apache Hadoop e Apache HBase, abordando desde a configuração da infraestrutura até o armazenamento, processamento e consulta de grandes volumes de dados.
 
